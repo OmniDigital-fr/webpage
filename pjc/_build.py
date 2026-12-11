@@ -23,6 +23,9 @@ PROJECTS = [
         "url": "https://www.sbe-boutique.com/",
         "instagram": "https://www.instagram.com/sbe_boutique/",
         "facebook": "https://www.facebook.com/profile.php?id=61595746539202",
+        # Em francês, o Facebook da SBE é a página "Santé et Bien Etre".
+        "facebook_fr": "https://www.facebook.com/profile.php?id=100094624795085",
+        "facebook_fr_name": "Santé et Bien Etre",
     },
     {
         "key": "broken", "name": "Broken Arms", "img": "media/broken.webp",
@@ -145,6 +148,9 @@ def esc(s):
 
 def card(p, t, eager):
     c = t["projects"][p["key"]]
+    fr = t["lang"] == "fr-FR"
+    fb = p.get("facebook_fr", p["facebook"]) if fr else p["facebook"]
+    fb_name = p.get("facebook_fr_name", p["name"]) if fr else p["name"]
     loading = 'fetchpriority="high"' if eager else 'loading="lazy"'
     return f"""<article class="card {p['key']}">
 <div class="photo"><img src="{p['img']}" alt="{esc(c['alt'])}" width="960" height="600" {loading} decoding="async"></div>
@@ -156,7 +162,7 @@ def card(p, t, eager):
 <div class="card-actions">
 <a class="btn btn-solid card-link" href="{p['url']}">{c['cta']} {icon('arrow', 'icon arrow')}</a>
 <a class="btn" href="{p['instagram']}" aria-label="{t['follow']} Instagram: {p['name']}">{icon('instagram')}<span>Instagram</span></a>
-<a class="btn" href="{p['facebook']}" aria-label="{t['follow']} Facebook: {p['name']}">{icon('facebook')}<span>Facebook</span></a>
+<a class="btn" href="{fb}" aria-label="{t['follow']} Facebook: {fb_name}">{icon('facebook')}<span>Facebook</span></a>
 </div>
 </div>
 </article>"""
