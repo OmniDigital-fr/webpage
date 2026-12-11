@@ -31,7 +31,7 @@ PROJECTS = [
         "facebook": "https://www.facebook.com/profile.php?id=61595688309415",
     },
     {
-        "key": "omni", "name": "OmniDigital", "img": "media/omni.webp",
+        "key": "omni", "name": "Omni Digital", "img": "media/omni.webp",
         "url": "https://www.omnidigital.fr/",
         "instagram": "https://www.instagram.com/omnidigital.agence/",
         "facebook": "https://www.facebook.com/profile.php?id=61581452367649",
@@ -40,8 +40,8 @@ PROJECTS = [
 
 PT = {
     "lang": "pt-PT", "og_locale": "pt_PT", "file": "index.html", "url": f"{SITE}/",
-    "title": "Paulo Da Costa | SBE Boutique, Broken Arms e OmniDigital",
-    "description": "Perfil de Paulo Da Costa: novidades da SBE Boutique (perfumaria), da Broken Arms (streetwear biker) e da OmniDigital (sites e SEO). Visita as lojas ou fala comigo.",
+    "title": "Paulo Da Costa | SBE Boutique, Broken Arms e Omni Digital",
+    "description": "Perfil de Paulo Da Costa: novidades da SBE Boutique (perfumaria), da Broken Arms (streetwear biker) e da Omni Digital (sites e SEO). Visita as lojas ou fala comigo.",
     "lang_label": "Idioma",
     "role": "Comércio online · Marketing digital",
     "intro": "Neste perfil partilho as novidades das minhas duas lojas online e da minha agência digital. Escolhe abaixo o que te interessa.",
@@ -83,8 +83,8 @@ PT = {
 
 FR = {
     "lang": "fr-FR", "og_locale": "fr_FR", "file": "fr.html", "url": f"{SITE}/fr.html",
-    "title": "Paulo Da Costa | SBE Boutique, Broken Arms et OmniDigital",
-    "description": "Profil de Paulo Da Costa : actus de SBE Boutique (parfumerie), Broken Arms (streetwear biker) et OmniDigital (sites et SEO). Visitez les boutiques ou contactez-moi.",
+    "title": "Paulo Da Costa | SBE Boutique, Broken Arms et Omni Digital",
+    "description": "Profil de Paulo Da Costa : actus de SBE Boutique (parfumerie), Broken Arms (streetwear biker) et Omni Digital (sites et SEO). Visitez les boutiques ou contactez-moi.",
     "lang_label": "Langue",
     "role": "E-commerce · Marketing digital",
     "intro": "Sur ce profil, je partage les nouveautés de mes deux boutiques en ligne et de mon agence digitale. Choisissez ce qui vous intéresse ci-dessous.",
@@ -203,7 +203,7 @@ def page(t):
 <meta property="og:image" content="{SITE}/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Paulo Da Costa · SBE Boutique · Broken Arms · OmniDigital">
+<meta property="og:image:alt" content="Paulo Da Costa · SBE Boutique · Broken Arms · Omni Digital">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css?v=5">
 <script src="language.js"></script>
